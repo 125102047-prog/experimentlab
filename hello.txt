@@ -1,1 +1,2 @@
 hello,this is the first programm.
+git helps in tracking the changes in the project.
